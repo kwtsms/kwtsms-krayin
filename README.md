@@ -24,7 +24,7 @@ All kwtSMS integrations: [kwtsms.com/integrations](https://www.kwtsms.com/integr
 ## Requirements
 
 - Krayin CRM 2.x (tested on 2.2.0; Laravel 12, PHP 8.3).
-- A kwtSMS account with API access. [Free test account](https://www.kwtsms.com/cportal/signup/).
+- A kwtSMS account with API access. [Free test account](https://www.kwtsms.com/cportal/signup/?utm_source=krayin&utm_medium=readme&utm_campaign=integrations).
 
 ## Installation
 
